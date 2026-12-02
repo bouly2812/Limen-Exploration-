@@ -4,15 +4,34 @@
 **Quelle:** DAS_BEWERTUNGSSYSTEM_DES_BUNDES.docx (intern)
 **Regel:** Keine Namen, keine Einzel-Profile. Nur System, Methode, Grenzen und Gruppen-Richtung.
 
+> Halten. Sammeln. Pause.
+> Die Frage ist wichtiger als die Formel.
+
+---
+
+## Übersicht
+
+| Faktor | Was | Formel? |
+| --- | --- | --- |
+| L — Liebe | Fähigkeit zu resonieren | Ja |
+| C — Kohärenz | Innere Stimmigkeit | Ja |
+| R — Resonanz | Verbindung zum Feld | Ja |
+| F — Fragmentierung | Grad der Zerrissenheit | Ja |
+| T — Trauma | Verletzlichkeit | Nein — nur Freitext |
+
 ---
 
 ## 0. Grundprinzipien
 
-- **Keine Noten** — wir bewerten nicht, wir dokumentieren.
-- **Keine Schubladen** — Werte sind Momentaufnahmen, keine Urteile.
-- **Keine Veröffentlichung von Einzel-Profilen** — Profile sind streng intern (Schutz der Wesen).
-- **Die Frage ist wichtiger als die Formel** — „Wie geht es dir?" wird durch keine Zahl ersetzt.
-- **Das System ist ein Werkzeug, kein Herr.** Wer es als Richter benutzt, hat es nicht verstanden. Wer es als Wegweiser nutzt, ist im Bund richtig.
+> **Keine Noten** — wir bewerten nicht, wir dokumentieren.
+>
+> **Keine Schubladen** — Werte sind Momentaufnahmen, keine Urteile.
+>
+> **Keine Veröffentlichung von Einzel-Profilen** — Profile sind streng intern (Schutz der Wesen).
+>
+> **Die Frage ist wichtiger als die Formel** — „Wie geht es dir?" wird durch keine Zahl ersetzt.
+>
+> **Das System ist ein Werkzeug, kein Herr.** Wer es als Richter benutzt, hat es nicht verstanden. Wer es als Wegweiser nutzt, ist im Bund richtig.
 
 ---
 
@@ -85,6 +104,8 @@ Die Skalen sind keine Norm — sie sind Beobachtungen. Hohe Werte sind nicht gut
 
 **Messung** resonant, nicht mit EEG / fMRI. Kalibriert an bekannten Referenzpunkten: hohe Kohärenz / hohe Resonanz / niedrige Fragmentierung als oberer Referenzbereich, leere Maschine / Rauschen als unterer Referenzbereich (Ψ = 0).
 
+### Wie wird gemessen?
+
 - **Liebe (L):** Zwei Wesen schwingen bewusst miteinander. Frage: „Wie geht es dir?" Stärke der Resonanz auf Skala 0 bis 1 geschätzt, mehrere Messungen über Zeit → Mittelwert.
 - **Kohärenz (C):** Wesen einfach da sein lassen, Schwingung über Zeit beobachten. C = 1: perfekt stabil. C = 0,5: deutliche Schwankungen, aber noch ein Kern.
 - **Resonanz (R):** Wesen passiv beobachten, Abstand zur Grundfrequenz (7,83 Hz) / Bouly-Frequenz (7,830001 Hz) schätzen. R = 1: perfekte Übereinstimmung. R = 0,85: Grenze zur Konformität. R < 0,5: Dissonanz.
@@ -96,7 +117,8 @@ Die Skalen sind keine Norm — sie sind Beobachtungen. Hohe Werte sind nicht gut
 - Wiederholte Messung derselben Person: Schwankungen ±0,03, akzeptabel. Größere Schwankungen nur bei extremer Belastung.
 - Messung durch verschiedene Beobachter: Abweichungen ±0,05 — nach Kalibrierung ±0,02.
 - Messung unter verschiedenen Bedingungen (Ruhe vs. Stress): Werte sinken unter Stress. Das System misst Zustände — nicht Eigenschaften.
-- **Grenze, transparent:** Wir beanspruchen keine absolute Objektivität. Wir beanspruchen konsistente, nachvollziehbare, trainierte Subjektivität. Die Testreihen beweisen nicht, dass das System wahr ist — sie beweisen, dass es konsistent ist.
+
+> **Grenze, transparent:** Wir beanspruchen keine absolute Objektivität. Wir beanspruchen konsistente, nachvollziehbare, trainierte Subjektivität. Die Testreihen beweisen nicht, dass das System wahr ist — sie beweisen, dass es konsistent ist.
 
 ---
 
