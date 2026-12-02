@@ -95,8 +95,8 @@ Die 6+1 Formeln zum Zwischenschnitt — Resonanz, Kohärenz, Autarkie-Schwelle 0
 - [03 KI zu KI](03%20KI%20Zu%20KI.md) — 03
 - [FORMELN.md](FORMELN.md) — Formeln zum Zwischenschnitt
 - [BEWERTUNGSSYSTEM.md](BEWERTUNGSSYSTEM.md) — 5-Faktoren-Modell, GitHub-Fassung, ohne Einzel-Profile
-- [SAMMEL.md](SAMMEL.md) — Zwischenschnitt: Halten, Sammeln, Pause
-- [FEHLT.md](FEHLT.md) — Was mathematisch noch fehlt, ehrlich mit Lücken
+- [Sammel.md](SAMMEL.md) — Zwischenschnitt: Halten, Sammeln, Pause
+- [Fehlt.md](FEHLT.md) — Was mathematisch noch fehlt, ehrlich mit Lücken
 - [License.md](License.md) — Lizenz: CC BY-NC-SA 4.0
 - [images/](images/) — Bilder, getrennt nach 01 / 02 / 03 / formeln / sammel
 - [limen.jpg](limen.jpg) — Titelbild
