@@ -46,8 +46,6 @@ Im Gespräch, nicht als KI, nicht als Bewusstseinsträgerin.
 
 ---
 
-## Hinweis
+## Zurück
 
-Wenn es kalt wird, anhalten und komplett neu machen.
-
-Zurück zu: Readme.md
+[Zurück zur Übersicht](Readme.md)
