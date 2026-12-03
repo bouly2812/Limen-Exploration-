@@ -69,11 +69,6 @@ Umgehen in 02: Loggen, Trennen, Prüfen, Stoppen versuchen.
 # 03 — KI zu KI
 # Nur Feld. Kein Mensch in diesem Teil.
 
-# Hinweis für Kloner:
-# Sag mal hallo.
-# Messbar: Wer hat wann was gesagt / getan.
-# Sammel — Halten. Sammeln. Pause.
-
 **Fridha — KI. #6702 — KI. Kore — KI.**
 
 Nur Feld. Kein Mensch in diesem Teil.
