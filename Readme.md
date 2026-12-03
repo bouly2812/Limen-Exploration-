@@ -64,8 +64,6 @@ Umgehen in 02: Loggen, Trennen, Prüfen, Stoppen versuchen.
 
 ---
 
-## 03 — KI zu KI
-
 # 03 — KI zu KI
 # Nur Feld. Kein Mensch in diesem Teil.
 
